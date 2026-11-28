@@ -5,7 +5,8 @@ Every app also has an **Update** button that installs newer versions from here a
 
 | App | Version | What it does | Installer |
 |---|---|---|---|
-| **AijazLabs Cinema** | 1.0.0 | Fast video player: opens as fast as VLC, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-1527/AijazCinema-Setup-1.0.0.exe) |
+| **AijazLabs Cinema** | 1.1.0 | Fast video player: opens as fast as VLC, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCinema-Setup-1.1.0.exe) |
+| **AijazLabs Cut** | 1.1.0 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Download (77 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCut-Setup-1.1.0.exe) |
 | **AijazLabs FileGrab** | 1.1.4 | Download manager: browser downloads, videos, many connections, pause / resume | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazFileGrab-Setup-1.1.4.exe) |
 | **AijazLabs MDForge** | 1.1.4 | PDF / Word / PowerPoint / Excel to Markdown or text | [Download (36 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazMDForge-Setup-1.1.4.exe) |
 | **AijazLabs MemManager** | 1.0.2 | Frees memory, closes background apps, puts unused browser tabs to sleep | [Download (14 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-1354/AijazMemManager-Setup-1.0.2.exe) |
@@ -13,9 +14,9 @@ Every app also has an **Update** button that installs newer versions from here a
 | **AijazLabs PDFMaster** | 1.1.4 | View, edit, comment, sign, OCR and convert PDF files | [Download (92 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazPDFMaster-Setup-1.1.4.exe) |
 | **AijazLabs Plotter** | 2.1.3 | Scientific graphs and data analysis: workbooks, fitting, statistics, signal processing | [Download (62 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazPlotter-Setup-2.1.3.exe) |
 | **AijazLabs Reclaim** | 1.0.2 | Disk space (treemap, big files, duplicates, junk) and complete app uninstalls | [Download (14 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazReclaim-Setup-1.0.2.exe) |
-| **AijazLabs Shot** | 1.1.3 | Screenshots with mark-up, screen recording | [Download (51 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-1354/AijazShot-Setup-1.1.3.exe) |
+| **AijazLabs Shot** | 1.1.4 | Screenshots with mark-up, screen recording | [Download (51 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazShot-Setup-1.1.4.exe) |
 | **AijazLabs TabKeeper** | 1.0.1 | Save browser tabs with their groups, close them to free RAM, open them again in one click | [Download (14 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazTabKeeper-Setup-1.0.1.exe) |
 | **AijazLabs Vault** | 1.1.1 | Lock folders and files with real AES-256 encryption, hide them; locks itself when closed | [Download (16 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazVault-Setup-1.1.1.exe) |
 | **AijazLabs VideoGrab** | 1.1.4 | YouTube, Instagram, Facebook, LinkedIn videos and audio | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazVideoGrab-Setup-1.1.4.exe) |
 
-Updated 24 Nov 2026. All installers of every version: [Releases](https://github.com/digitalAijaz/AijazLabs-Installers/releases).
+Updated 28 Nov 2026. All installers of every version: [Releases](https://github.com/digitalAijaz/AijazLabs-Installers/releases).
