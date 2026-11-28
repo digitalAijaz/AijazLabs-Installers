@@ -5,7 +5,7 @@ Every app also has an **Update** button that installs newer versions from here a
 
 | App | Version | What it does | Installer |
 |---|---|---|---|
-| **AijazLabs Cinema** | 1.1.0 | Fast video player: opens as fast as VLC, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCinema-Setup-1.1.0.exe) |
+| **AijazLabs Cinema** | 1.1.0 | Fast video player: opens in a moment, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCinema-Setup-1.1.0.exe) |
 | **AijazLabs Cut** | 1.1.0 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Download (77 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCut-Setup-1.1.0.exe) |
 | **AijazLabs FileGrab** | 1.1.4 | Download manager: browser downloads, videos, many connections, pause / resume | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazFileGrab-Setup-1.1.4.exe) |
 | **AijazLabs MDForge** | 1.1.4 | PDF / Word / PowerPoint / Excel to Markdown or text | [Download (36 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazMDForge-Setup-1.1.4.exe) |
