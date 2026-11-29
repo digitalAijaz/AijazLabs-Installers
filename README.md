@@ -6,7 +6,7 @@ Every app also has an **Update** button that installs newer versions from here a
 | App | Version | What it does | Installer |
 |---|---|---|---|
 | **AijazLabs Cinema** | 1.1.0 | Fast video player: opens in a moment, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-1959/AijazCinema-Setup-1.1.0.exe) |
-| **AijazLabs Cut** | 2.0.1 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Download (79 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.29-1815/AijazCut-Setup-2.0.1.exe) |
+| **AijazLabs Cut** | 2.1.0 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Download (79 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.29-1943/AijazCut-Setup-2.1.0.exe) |
 | **AijazLabs FileGrab** | 1.1.4 | Download manager: browser downloads, videos, many connections, pause / resume | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.24-2235/AijazFileGrab-Setup-1.1.4.exe) |
 | **AijazLabs FileWrap** | 1.0.0 | Open, extract and create archives: zip, 7z, rar, tar, iso and more; passwords, split parts | [Download (16 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.28-2306/AijazFileWrap-Setup-1.0.0.exe) |
 | **AijazLabs MasterKey** | 1.0.0 | Password manager: one encrypted file, no account; Windows Hello, browser fill, 2FA codes, sync | [Download (19 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.11.29-1209/AijazMasterKey-Setup-1.0.0.exe) |
