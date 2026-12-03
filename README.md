@@ -6,7 +6,7 @@ Already have an app? The small **patch update** brings it to the newest version.
 
 | App | Version | What it does | Download | Update |
 |---|---|---|---|---|
-| **AijazLabs Cinema** | 1.2.0 | Fast video player: opens in a moment, every format and codec built in | [Full app (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazCinema-Setup-1.2.0.exe) | - |
+| **AijazLabs Cinema** | 1.2.1 | Fast video player: opens in a moment, every format and codec built in | [Full app (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.03-1219/AijazCinema-Setup-1.2.1.exe) | - |
 | **AijazLabs Cut** | 2.2.0 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Full app (78 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazCut-Setup-2.2.0.exe) | - |
 | **AijazLabs FileGrab** | 1.2.1 | Download manager: browser downloads, videos, many connections, pause / resume | [Full app (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.03-0949/AijazFileGrab-Setup-1.2.1.exe) | - |
 | **AijazLabs FileWrap** | 1.1.0 | Open, extract and create archives: zip, 7z, rar, tar, iso and more; passwords, split parts | [Full app (16 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazFileWrap-Setup-1.1.0.exe) | - |
