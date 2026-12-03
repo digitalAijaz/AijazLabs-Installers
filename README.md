@@ -7,7 +7,7 @@ Every app also has an **Update** button that installs newer versions from here a
 |---|---|---|---|
 | **AijazLabs Cinema** | 1.2.0 | Fast video player: opens in a moment, every format and codec built in | [Download (48 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazCinema-Setup-1.2.0.exe) |
 | **AijazLabs Cut** | 2.2.0 | Video editor: cut, trim and join videos (lossless in seconds), crop, speed, text, presets | [Download (78 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazCut-Setup-2.2.0.exe) |
-| **AijazLabs FileGrab** | 1.2.0 | Download manager: browser downloads, videos, many connections, pause / resume | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazFileGrab-Setup-1.2.0.exe) |
+| **AijazLabs FileGrab** | 1.2.1 | Download manager: browser downloads, videos, many connections, pause / resume | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.03-0949/AijazFileGrab-Setup-1.2.1.exe) |
 | **AijazLabs FileWrap** | 1.1.0 | Open, extract and create archives: zip, 7z, rar, tar, iso and more; passwords, split parts | [Download (16 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazFileWrap-Setup-1.1.0.exe) |
 | **AijazLabs Find** | 1.1.0 | Instant file search: results while you type, opens from anywhere with one key press | [Download (14 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazFind-Setup-1.1.0.exe) |
 | **AijazLabs MasterKey** | 1.1.0 | Password manager: one encrypted file, no account; Windows Hello, browser fill, 2FA codes, sync | [Download (20 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazMasterKey-Setup-1.1.0.exe) |
@@ -23,4 +23,4 @@ Every app also has an **Update** button that installs newer versions from here a
 | **AijazLabs Vault** | 1.2.0 | Lock folders and files with real AES-256 encryption, hide them; locks itself when closed | [Download (16 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazVault-Setup-1.2.0.exe) |
 | **AijazLabs VideoGrab** | 1.2.0 | YouTube, Instagram, Facebook, LinkedIn videos and audio | [Download (82 MB)](https://github.com/digitalAijaz/AijazLabs-Installers/releases/download/updates-2026.12.02-2303/AijazVideoGrab-Setup-1.2.0.exe) |
 
-Updated 02 Dec 2026. All installers of every version: [Releases](https://github.com/digitalAijaz/AijazLabs-Installers/releases).
+Updated 03 Dec 2026. All installers of every version: [Releases](https://github.com/digitalAijaz/AijazLabs-Installers/releases).
